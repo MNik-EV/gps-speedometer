@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#121212">
+    <meta name="description" content="Professional GPS Speedometer and Logger PWA">
+    <title>Velocimeter Pro</title>
+    
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icon-192.png">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app-container">
+        <header class="status-bar">
+            <div class="signal-indicator" id="gpsStatus">
+                <span class="dot"></span> <span id="gpsText">Searching...</span>
+            </div>
+            <div class="accuracy">Acc: <span id="accuracyVal">--</span>m</div>
+        </header>
+
+        <section class="hud-display">
+            <h1 id="speedValue">0.0</h1>
+            <span class="unit">KM/H</span>
+        </section>
+
+        <section class="info-grid">
+            <div class="info-card">
+                <span class="label">Duration</span>
+                <span class="value" id="timer">00:00:00</span>
+            </div>
+            <div class="info-card">
+                <span class="label">Distance</span>
+                <span class="value" id="distValue">0.00 <small>km</small></span>
+            </div>
+            <div class="info-card">
+                <span class="label">Logged Points</span>
+                <span class="value" id="logCount">0</span>
+            </div>
+        </section>
+
+        <footer class="controls">
+            <button id="btnToggle" class="btn btn-primary">START</button>
+            <button id="btnExport" class="btn btn-secondary" disabled>EXPORT CSV</button>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
